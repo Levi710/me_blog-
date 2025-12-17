@@ -1,9 +1,7 @@
 'use client'
 
-import Navbar from '@/components/Navbar'
 import Hero from '@/components/Hero'
 import About from '@/components/About'
-import Footer from '@/components/Footer'
 import BlogCard from '@/components/BlogCard'
 import { Container, SimpleGrid, Heading, Box, Text } from '@chakra-ui/react'
 
@@ -34,7 +32,6 @@ const POSTS = [
 export default function Home() {
   return (
     <Box bg="black" minH="100vh" color="white">
-      <Navbar />
       <Hero />
       <About />
 
@@ -48,8 +45,6 @@ export default function Home() {
           ))}
         </SimpleGrid>
       </Container>
-
-      <Footer />
     </Box>
   );
 }

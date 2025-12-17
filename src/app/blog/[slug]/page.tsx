@@ -1,7 +1,5 @@
 'use client'
 
-import Navbar from '@/components/Navbar'
-import Footer from '@/components/Footer'
 import { Container, Heading, Text, Box, Tag, Stack } from '@chakra-ui/react'
 import { useParams } from 'next/navigation'
 
@@ -19,7 +17,6 @@ export default function BlogPost() {
 
     return (
         <Box bg="black" minH="100vh" color="white">
-            <Navbar />
             <Container maxW={'4xl'} pt={32} pb={16}>
                 <Tag.Root colorPalette="cyan" mb={4}>
                     <Tag.Label>Next.js</Tag.Label>
@@ -36,7 +33,6 @@ export default function BlogPost() {
                     {content}
                 </Box>
             </Container>
-            <Footer />
         </Box>
     );
 }
