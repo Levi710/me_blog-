@@ -29,7 +29,7 @@ const POSTS = [
 
 export default function BlogList() {
     return (
-        <Box bg="black" minH="100vh" color="white">
+        <Box>
             <Container maxW={'7xl'} pt={24} pb={16}>
                 <Heading as="h1" mb={10} fontSize="5xl" textAlign="center">
                     All <Text as="span" color="cyan.400">Articles</Text>

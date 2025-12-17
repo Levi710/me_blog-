@@ -30,7 +30,7 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <body className={`${geistSans.variable} ${geistMono.variable}`}>
         <Providers>
-          <Flex direction="column" minH="100vh">
+          <Flex direction="column" minH="100vh" bg="black" color="white">
             <Navbar />
             <Box flex="1">
               {children}

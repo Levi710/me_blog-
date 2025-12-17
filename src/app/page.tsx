@@ -31,7 +31,7 @@ const POSTS = [
 
 export default function Home() {
   return (
-    <Box bg="black" minH="100vh" color="white">
+    <Box>
       <Hero />
       <About />
 

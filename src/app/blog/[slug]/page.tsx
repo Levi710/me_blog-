@@ -16,7 +16,7 @@ export default function BlogPost() {
   `
 
     return (
-        <Box bg="black" minH="100vh" color="white">
+        <Box>
             <Container maxW={'4xl'} pt={32} pb={16}>
                 <Tag.Root colorPalette="cyan" mb={4}>
                     <Tag.Label>Next.js</Tag.Label>
