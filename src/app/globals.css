@@ -1,0 +1,9 @@
+/* Chakra UI handles most styles. 
+   Keeping this file for specific non-Chakra overrides if needed. 
+*/
+html,
+body {
+  padding: 0;
+  margin: 0;
+  scroll-behavior: smooth;
+}
