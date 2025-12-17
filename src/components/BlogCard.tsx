@@ -11,7 +11,7 @@ interface BlogCardProps {
     slug: string;
 }
 
-export default function BlogCard({ title, description, date }: BlogCardProps) {
+export default function BlogCard({ title, description, date, slug }: BlogCardProps) {
     return (
         <ChakraLink asChild _hover={{ textDecoration: 'none' }}>
             <NextLink href={`/blog/${slug}`}>
